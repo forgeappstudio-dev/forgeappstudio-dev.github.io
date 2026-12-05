@@ -1,0 +1,9 @@
+{
+  "banner": true,
+  "bannerDev": true,
+  "interstitial": false,
+  "interstitialDev": true,
+  "everyRuns": 3,
+  "minSeconds": 90,
+  "skipFirstRuns": 3
+}
